@@ -5,7 +5,7 @@
 
 body {
     background-color: lightgray;
-    font-family: Arial, sans-serif;
+    font-family:'Courier New', Courier, monospace, sans-serif;
 }
 
 .home-header {
@@ -23,12 +23,53 @@ body {
 }
 
 .card {
-    width: 220px;
+    max-width: 220px;
+    position: relative;
 }
 
 .card img {
+    display: block;
     width: 100%;
     height: 160px;
-    border-radius: px;
+    border-radius: 20px;
     object-fit: cover;
+}
+
+.card .card-title, .card .card-tag{
+  opacity: 0;
+  position: absolute;
+  bottom: 12px;
+  color : white;
+  font-size: 10px;
+  font-weight: normal;
+  transition: opacity 800ms ease-in-out;
+
+}
+
+.card .card-title{
+  left: 12px;
+}
+
+.card .card-tag{
+  right:12px;
+}
+
+
+.card:hover .card-title, .card:hover .card-tag, .card:hover::before{
+  opacity: 1;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  border-radius: 20px;
+  transition: opacity 800ms ease-in-out;
+  background: #0f2630;
+  background: linear-gradient(
+    0deg,
+    rgb(32, 38, 40) 0%,
+    rgba(77, 72, 24, 0.35) 100%
+  );
 }
