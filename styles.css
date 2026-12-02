@@ -1,34 +1,34 @@
-@import url("https://fonts.googleapis.com/css2?family=...");
-
 * {
-  margin: 0;
-  padding: 0;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-  background-color: rgb(255, 255, 255);
-  color: rgb(0, 0, 0);
-  font-family: "Geomini", sans-serif;
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
 }
 
-img {
-  max-width: 100%;
-}
-/* class selectors */
-.home-header{
-  text-align: center;
-  padding: 20px 0;
-  border-bottom: 2px solid #2c2b2b;
-  margin-bottom: 30px;
+.home-header {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid black;
 }
 
-.filter-container {
+.all_images {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
 }
 
-.card{
-    max-width: 220px;
+.card {
+    width: 220px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    border-radius: px;
+    object-fit: cover;
 }
