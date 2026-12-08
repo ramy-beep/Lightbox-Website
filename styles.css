@@ -6,6 +6,9 @@
 body {
     background-color: lightgray;
     font-family:'Courier New', Courier, monospace, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .home-header {
@@ -75,4 +78,13 @@ body {
     rgb(32, 38, 40) 0%,
     rgba(77, 72, 24, 0.35) 100%
   );
+}
+
+h2 {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin-top: auto;
 }
