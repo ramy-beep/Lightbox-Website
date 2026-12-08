@@ -33,6 +33,7 @@ body {
     height: 160px;
     border-radius: 20px;
     object-fit: cover;
+    transition: height 300ms;
 }
 
 .card .card-title, .card .card-tag{
@@ -58,7 +59,9 @@ body {
 .card:hover .card-title, .card:hover .card-tag, .card:hover::before{
   opacity: 1;
 }
-
+.card:hover img{
+  height: 200px;
+}
 .card::before {
   content: "";
   position: absolute;
