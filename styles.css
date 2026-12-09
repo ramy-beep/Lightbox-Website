@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: lightgray;
+    background-color: rgb(196, 133, 215);
     font-family:'Courier New', Courier, monospace, sans-serif;
     min-height: 100vh;
     display: flex;
@@ -15,7 +15,7 @@ body {
     text-align: center;
     padding: 20px;
     margin-bottom: 30px;
-    border-bottom: 2px solid black;
+    border-bottom: 2px solid rgb(255, 153, 0);
 }
 
 .all_images {
@@ -43,7 +43,7 @@ body {
   opacity: 0;
   position: absolute;
   bottom: 12px;
-  color : white;
+  color : rgb(217, 124, 17);
   font-size: 10px;
   font-weight: normal;
   transition: opacity 800ms ease-in-out;
