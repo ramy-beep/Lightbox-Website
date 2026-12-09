@@ -16,4 +16,15 @@ const images = [
   },
 ];
 
-console.log(images);
+document.querySelector(".filter-container").innerHTML = `
+    <article class="card">
+    <img
+            src="${images[1].src}"
+            alt="some flowers in the garden"
+        />
+        <h3 class="card-title">${images[1].title}</h3>
+        <span class="card-tag">nature</span>
+    </article>
+
+
+`;
