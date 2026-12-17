@@ -28,10 +28,21 @@ images.forEach(function (image) {
   `;
 });
 
-const firstArt = document.querySelector("article");
+// select a collection of elements
+const collectionOfImages = document.querySelectorAll(".card");
 
-document.querySelectorAll("article").forEach((article) => {
-  article.addEventListener("click", (event) => {
-    console.log(event.target);
+// add an event listener to each one of them
+collectionOfImages.forEach((element) => {
+  element.addEventListener("click", (e) => {
+    // select clicked image
+    let selectedImage = e.target.querySelector("img");
+    // select modal image
+    let modalImg = document
+      .querySelector(".modal-container")
+      .querySelector("img");
+    // change modal image by the selected image
+    modalImg.src = selectedImage.src;
+    // show the modal
+    document.querySelector(".modal").style.display = "block";
   });
 });
